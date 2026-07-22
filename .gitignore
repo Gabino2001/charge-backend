@@ -1,0 +1,16 @@
+# Maven
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Fichiers de configuration sensibles
+src/main/resources/application-local.yml
+
+# Variables d'environnement
+.env
